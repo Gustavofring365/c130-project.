@@ -170,3 +170,35 @@ div + section { margin-top: 0; }
   .scene-fade-bottom { height: 30vh; }
   .scene-fade-top    { height: 25vh; }
 }
+
+
+/* ================================================================
+   MOBILE — полная адаптация
+   Все breakpoints: 480px (xs), 640px (sm), 768px (md)
+================================================================ */
+
+/* ── ТЕЛЕФОН (до 480px) ── */
+@media (max-width: 480px) {
+
+  /* Сцены */
+  .scene { height: 100svh; }
+  .scene-bg { top: -6%; bottom: -6%; }
+  .scene-fade-bottom { height: 25vh; }
+  .scene-fade-top    { height: 20vh; }
+
+  /* Скроллбар убираем на мобиле */
+  ::-webkit-scrollbar { display: none; }
+}
+
+/* ── ПЛАНШЕТ (до 768px) ── */
+@media (max-width: 768px) {
+
+  /* Scene01 title — меньше и левее */
+  .s1-title-wrap {
+    right: 1.5rem !important;
+    bottom: 12vh !important;
+  }
+
+  /* Убираем ScrollProgress линию на мобиле — занимает место */
+  .scroll-progress-line { display: none; }
+}

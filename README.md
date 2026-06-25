@@ -100,4 +100,3 @@ npm run start
 Все изображения в `public/images/`.
 Именование: `scene01.jpg`, `scene02.jpg`, ...
 Next.js автоматически их обслуживает.
-"# c130-project" 
